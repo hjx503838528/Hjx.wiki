@@ -1,12 +1,12 @@
-Ralax Games and its affiliates (“Company” or “we”) respect the privacy of its users (“User” or “you”) and are committed to protect the User’s information, be it yours or your children’s. We believe that you have a right to know our practices regarding the information we may collect and use when you use our Products (as defined on the Terms of Use) and website (the “Service”).
+Hjx Games and its affiliates (“Company” or “we”) respect the privacy of its users (“User” or “you”) and are committed to protect the User’s information, be it yours or your children’s. We believe that you have a right to know our practices regarding the information we may collect and use when you use our Products (as defined on the Terms of Use) and website (the “Service”).
 
-1,Which kind of information would be collected by Ralax Games
+1,Which kind of information would be collected by Hjx Games
 
 When you access or use the Service, Company may use industry-wide technologies such as “cookies” and Flash (or similar technologies), which stores certain information on your computer (“Local Storage”) and which will allow us to enable automatic activation of certain features, and make your Service experience much more convenient and effortless. The cookies used by the Service are created per session, does not include any information about you, other than your session key and are removed as your session ends. It is easy to prohibit the Local Storage. Most browsers will allow you to erase cookies from your computer’s hard drive, block acceptance of cookies, or receive a warning before a cookie is stored. In order to erase or disable the Local Storage option in Flash you should use the settings option of Flash according to the specific instructions provided by the technology provider. However, if you block or erase cookies, or change the settings of Flash, your online experience may be limited.
 
-（1）Off-line using: Part of apps which developed by Ralax Games could be used when its off-line(no GPS connected), Ralax Games and The third party will not collect any of your information;
+（1）Off-line using: Part of apps which developed by Hjx Games could be used when its off-line(no GPS connected), Hjx Games and The third party will not collect any of your information;
 
-（2）On-line using: below mentioned data may be collected by Ralax Games
+（2）On-line using: below mentioned data may be collected by Hjx Games
 
 Non-personal Information: We use third-party services to collect Non-personal and non-identifiable information (“Non-personal Information”). To put it simply, we have no idea what is the identity of the User from which we have collected the Non-personal Information. Non-personal Information which is being gathered consists of technical information and behavioral information, as detailed below:
 
@@ -21,12 +21,12 @@ Technical information • Type of operation system (e.g. Android/IOS etc.)
                              • Android or iOS Vendor (e.g. Galaxy, HTC, iPhone, etc.)
 
                              •Location: rough geographic location
-2, How Ralax Games use the collected information
+2, How Hjx Games use the collected information
 
-Collected information will be used to improve the performance and know the trends of users only. Ralax Games never leak the data to anyone or Third Party by any means. The relative information would never be sale/shared/offered to other company. Unless Ralax Games is forced to fulfill her obligation by court, or company merger and acquisition.
+Collected information will be used to improve the performance and know the trends of users only. Hjx Games never leak the data to anyone or Third Party by any means. The relative information would never be sale/shared/offered to other company. Unless Hjx Games is forced to fulfill her obligation by court, or company merger and acquisition.
 
-Ralax Games will not collect other information
-Ralax Games will never ask for your personal information when you download our app or visit our website, unless data is needed to identify the device, like MEID\ cookies. Ralax Games will never connect with children(under 13 years old) and gather their information. If you think that your kid`s information had collected by Ralax Games, please inform us, and we will delete relative data as soon as we can!
+Hjx Games will not collect other information
+Hjx Games will never ask for your personal information when you download our app or visit our website, unless data is needed to identify the device, like MEID\ cookies. Hjx Games will never connect with children(under 13 years old) and gather their information. If you think that your kid`s information had collected by Hjx Games, please inform us, and we will delete relative data as soon as we can!
 
 4,Changes to the Privacy Policy
 
@@ -34,4 +34,4 @@ The terms of this Privacy Policy will govern the use of the Service and any info
 
 5,Other Questions?
 
-If you have any questions (or comments) concerning this Privacy Policy, you are most welcomed to send us an email to the following address: hanwudadi2017@163.com, and we will make an effort to reply within a reasonable timeframe.
+If you have any questions (or comments) concerning this Privacy Policy, you are most welcomed to send us an email to the following address: 1552993520@163.com, and we will make an effort to reply within a reasonable timeframe.
